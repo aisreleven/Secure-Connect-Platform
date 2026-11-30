@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Connect</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Secure Connect</h1>
+
+    <section id="auth" class="card">
+      <h2>Login / Signup</h2>
+      <input id="username" type="text" placeholder="Username (signup)">
+      <input id="email" type="email" placeholder="Email">
+      <input id="password" type="password" placeholder="Password">
+      <div class="buttons">
+        <button id="signup">Signup</button>
+        <button id="login">Login</button>
+      </div>
+    </section>
+
+    <section id="app" class="card hidden">
+      <div class="topbar">
+        <p id="welcome"></p>
+        <button id="logout">Logout</button>
+      </div>
+
+      <div class="grid">
+        <div>
+          <h2>Notes</h2>
+          <input id="note-title" type="text" placeholder="Note title">
+          <textarea id="note-content" placeholder="Note content"></textarea>
+          <button id="add-note">Add note</button>
+          <div id="notes"></div>
+        </div>
+
+        <div>
+          <h2>Real-time Chat</h2>
+          <div id="messages" class="messages"></div>
+          <div class="chat-input">
+            <input id="message" type="text" placeholder="Type a message">
+            <button id="send">Send</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
